@@ -1,0 +1,24 @@
+# Core ML
+ultralytics>=8.3.0
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.45.0
+accelerate>=0.27.0
+qwen-vl-utils>=0.0.8
+
+# OCR
+easyocr>=1.7.1
+
+# Image processing
+opencv-python>=4.9.0
+Pillow>=10.0.0
+
+# PDF support (also requires: apt-get install -y poppler-utils on Colab)
+pdf2image>=1.17.0
+
+# 4-bit quantization — keeps Qwen2-VL-7B under 5GB VRAM on T4 free tier
+bitsandbytes>=0.43.0
+
+# Utilities
+python-dotenv>=1.0.0
+numpy>=1.24.0
